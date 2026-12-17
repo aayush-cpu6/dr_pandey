@@ -342,3 +342,30 @@ html, body, main, section, .tooth-stage, .case-placeholder,
 .clinic-proof-status i{width:6px;height:6px;border-radius:50%;background:#8ca88b;box-shadow:0 0 0 3px #edf3e9}
 @media(max-width:640px){.clinic-ticker{height:25px}.clinic-ticker-item{gap:14px;padding:0 17px;font-size:7px}.clinic-proof-card{min-height:92px;padding:11px}.clinic-proof-detail{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.clinic-ticker-track{animation:none}.clinic-proof-card{transition:none}}
+
+
+/* Requested header order: navigation, moving green ticker, then original clinic information row */
+.clinic-ticker{height:28px;order:2}
+.clinic-proof{background:#fff;border-top:0;border-bottom:1px solid #e7ebe5}
+.clinic-proof-inner{padding-top:20px;padding-bottom:28px}
+.clinic-proof-heading{margin:0 0 22px;color:#77827a}
+.clinic-proof-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.clinic-proof-original{display:flex;min-height:112px;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:7px;padding:0 20px;border-right:1px solid #e7ebe5;background:transparent}
+.clinic-proof-original:first-child{padding-left:0}
+.clinic-proof-original:last-child{border-right:0}
+.clinic-proof-original .clinic-proof-value{font-size:32px;color:#263b34}
+.clinic-proof-original .clinic-proof-label{margin-top:4px;color:#77827a;font-size:10px;font-weight:500;letter-spacing:.09em}
+.clinic-proof-original .clinic-proof-detail{font-size:13px;color:#77827a}
+.clinic-proof-link{margin-top:8px;color:#263b34;font-size:11px}
+.clinic-proof-original:hover .clinic-proof-link{text-decoration:underline;text-underline-offset:3px}
+.clinic-proof-original:before{display:none}
+@media(max-width:640px){
+ .clinic-proof-inner{padding-top:17px;padding-bottom:20px}
+ .clinic-proof-heading{margin-bottom:15px}
+ .clinic-proof-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+ .clinic-proof-original{min-height:105px;padding:12px;border-right:1px solid #e7ebe5;border-bottom:1px solid #e7ebe5}
+ .clinic-proof-original:first-child{padding-left:0}
+ .clinic-proof-original:nth-child(2n){border-right:0}
+ .clinic-proof-original:nth-last-child(-n+2){border-bottom:0}
+ .clinic-proof-original .clinic-proof-value{font-size:27px}
+}
