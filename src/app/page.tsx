@@ -66,11 +66,12 @@ export default function Home() {
         </div>
       </div>
 
+      {/* Reordered per request: original sections 4 and 5 now lead the content sequence. */}
+      <ClinicPlaceholders />
+      <RealCases />
       <ToothLab />
       <TreatmentIndex />
       <TrustStrip />
-      <ClinicPlaceholders />
-      <RealCases />
       <VisitSection />
       <AppointmentForm />
     </main>
