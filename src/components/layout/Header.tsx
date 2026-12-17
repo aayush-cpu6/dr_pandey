@@ -3,10 +3,33 @@
 import { BUSINESS, CONTACT } from "@/lib/constants";
 import { useLanguage } from "@/components/SiteShell";
 
+const tickerItems = [
+  "NABH Accredited",
+  "CGHS Empanelled",
+  "DGEHS Empanelled",
+  `5.0 Google Rating · ${BUSINESS.reviews} reviews`,
+  BUSINESS.hours,
+];
+
 export default function Header() {
   const { language, setLanguage } = useLanguage();
   return (
-    <header className="sticky top-0 z-50 border-b border-hairline bg-enamel/95 backdrop-blur-sm">
+    <header className="sticky top-0 z-50 border-b border-hairline bg-white/95 backdrop-blur-sm">
+      <div className="clinic-ticker" aria-label="Clinic highlights">
+        <div className="clinic-ticker-track">
+          {[0, 1].map((copy) => (
+            <div className="clinic-ticker-group" key={copy} aria-hidden={copy === 1}>
+              {tickerItems.map((item, index) => (
+                <span className="clinic-ticker-item" key={item}>
+                  {item}
+                  <i aria-hidden="true">{index === tickerItems.length - 1 ? "✦" : "✦"}</i>
+                </span>
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
+
       <div className="section-wrap flex min-h-[72px] items-center justify-between gap-4">
         <a href="#top" className="flex min-w-0 flex-col" aria-label={`${BUSINESS.name} home`}>
           <span className="display-font text-[21px] leading-none tracking-tight sm:text-2xl">Dr. Pandey&apos;s</span>
@@ -24,22 +47,22 @@ export default function Header() {
         </nav>
       </div>
 
-      <div className="border-t border-hairline bg-[#f7f3ef]">
-        <div className="section-wrap py-3 sm:py-4">
-          <p className="eyebrow mb-3 text-muted-ink">Clinic credentials & patient rating</p>
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-0">
-            <a href={CONTACT.googleListing} target="_blank" rel="noreferrer" className="group rounded-sm border border-[#e7dcd4] bg-white/70 p-3 transition hover:border-terracotta/60 hover:bg-white sm:border-y-0 sm:border-l-0 sm:border-r sm:border-[#e7dcd4] sm:px-5 sm:py-2">
-              <span className="display-font text-2xl leading-none sm:text-3xl">5.0 <span className="text-terracotta">★</span></span>
-              <span className="mt-1 block text-[9px] font-semibold uppercase tracking-[.16em] text-muted-ink">Google rating</span>
-              <span className="mt-1 block text-[10px] text-muted-ink">{BUSINESS.reviews} reviews · View listing ↗</span>
+      <div className="clinic-proof">
+        <div className="section-wrap py-4 sm:py-5">
+          <p className="eyebrow mb-3 text-muted-ink">Clinic information · Verified highlights</p>
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
+            <a href={CONTACT.googleListing} target="_blank" rel="noreferrer" className="clinic-proof-card clinic-proof-rating">
+              <span className="clinic-proof-value">5.0 <b>★</b></span>
+              <span className="clinic-proof-label">Google rating</span>
+              <span className="clinic-proof-detail">{BUSINESS.reviews} reviews · View listing ↗</span>
             </a>
             {BUSINESS.credentials.map((item) => {
               const [name, ...detail] = item.split(" ");
               return (
-                <div key={item} className="rounded-sm border border-[#e7dcd4] bg-white/70 p-3 sm:rounded-none sm:border-y-0 sm:border-r sm:border-[#e7dcd4] sm:px-5 sm:py-2">
-                  <span className="display-font text-2xl leading-none sm:text-3xl">{name}</span>
-                  <span className="mt-1 block text-[9px] font-semibold uppercase tracking-[.16em] text-muted-ink">{detail.join(" ")}</span>
-                  <span className="mt-1 block text-[10px] font-medium text-terracotta">Clinic credential</span>
+                <div key={item} className="clinic-proof-card">
+                  <span className="clinic-proof-value">{name}</span>
+                  <span className="clinic-proof-label">{detail.join(" ")}</span>
+                  <span className="clinic-proof-detail clinic-proof-status"><i aria-hidden="true" /> Listed clinic credential</span>
                 </div>
               );
             })}
