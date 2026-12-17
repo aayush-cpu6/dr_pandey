@@ -15,21 +15,6 @@ export default function Header() {
   const { language, setLanguage } = useLanguage();
   return (
     <header className="sticky top-0 z-50 border-b border-hairline bg-white/95 backdrop-blur-sm">
-      <div className="clinic-ticker" aria-label="Clinic highlights">
-        <div className="clinic-ticker-track">
-          {[0, 1].map((copy) => (
-            <div className="clinic-ticker-group" key={copy} aria-hidden={copy === 1}>
-              {tickerItems.map((item, index) => (
-                <span className="clinic-ticker-item" key={item}>
-                  {item}
-                  <i aria-hidden="true">{index === tickerItems.length - 1 ? "✦" : "✦"}</i>
-                </span>
-              ))}
-            </div>
-          ))}
-        </div>
-      </div>
-
       <div className="section-wrap flex min-h-[72px] items-center justify-between gap-4">
         <a href="#top" className="flex min-w-0 flex-col" aria-label={`${BUSINESS.name} home`}>
           <span className="display-font text-[21px] leading-none tracking-tight sm:text-2xl">Dr. Pandey&apos;s</span>
@@ -47,22 +32,36 @@ export default function Header() {
         </nav>
       </div>
 
+      <div className="clinic-ticker" aria-label="Clinic highlights">
+        <div className="clinic-ticker-track">
+          {[0, 1].map((copy) => (
+            <div className="clinic-ticker-group" key={copy} aria-hidden={copy === 1}>
+              {tickerItems.map((item) => (
+                <span className="clinic-ticker-item" key={item}>
+                  {item}<i aria-hidden="true">✦</i>
+                </span>
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
+
       <div className="clinic-proof">
-        <div className="section-wrap py-4 sm:py-5">
-          <p className="eyebrow mb-3 text-muted-ink">Clinic information · Verified highlights</p>
-          <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
-            <a href={CONTACT.googleListing} target="_blank" rel="noreferrer" className="clinic-proof-card clinic-proof-rating">
+        <div className="section-wrap clinic-proof-inner">
+          <p className="eyebrow clinic-proof-heading">Clinic information</p>
+          <div className="clinic-proof-grid">
+            <a href={CONTACT.googleListing} target="_blank" rel="noreferrer" className="clinic-proof-original clinic-proof-rating">
               <span className="clinic-proof-value">5.0 <b>★</b></span>
               <span className="clinic-proof-label">Google rating</span>
-              <span className="clinic-proof-detail">{BUSINESS.reviews} reviews · View listing ↗</span>
+              <span className="clinic-proof-detail">{BUSINESS.reviews} reviews</span>
+              <span className="clinic-proof-link">View Google listing ↗</span>
             </a>
             {BUSINESS.credentials.map((item) => {
               const [name, ...detail] = item.split(" ");
               return (
-                <div key={item} className="clinic-proof-card">
+                <div key={item} className="clinic-proof-original">
                   <span className="clinic-proof-value">{name}</span>
                   <span className="clinic-proof-label">{detail.join(" ")}</span>
-                  <span className="clinic-proof-detail clinic-proof-status"><i aria-hidden="true" /> Listed clinic credential</span>
                 </div>
               );
             })}
