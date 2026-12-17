@@ -23,6 +23,29 @@ export default function Header() {
           <a href={CONTACT.call} className="cta-primary min-h-10 px-4" aria-label={`Call ${BUSINESS.name}`}>Call <span className="hidden sm:inline">clinic</span></a>
         </nav>
       </div>
+
+      <div className="border-t border-hairline bg-[#f7f3ef]">
+        <div className="section-wrap py-3 sm:py-4">
+          <p className="eyebrow mb-3 text-muted-ink">Clinic credentials & patient rating</p>
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-0">
+            <a href={CONTACT.googleListing} target="_blank" rel="noreferrer" className="group rounded-sm border border-[#e7dcd4] bg-white/70 p-3 transition hover:border-terracotta/60 hover:bg-white sm:border-y-0 sm:border-l-0 sm:border-r sm:border-[#e7dcd4] sm:px-5 sm:py-2">
+              <span className="display-font text-2xl leading-none sm:text-3xl">5.0 <span className="text-terracotta">★</span></span>
+              <span className="mt-1 block text-[9px] font-semibold uppercase tracking-[.16em] text-muted-ink">Google rating</span>
+              <span className="mt-1 block text-[10px] text-muted-ink">{BUSINESS.reviews} reviews · View listing ↗</span>
+            </a>
+            {BUSINESS.credentials.map((item) => {
+              const [name, ...detail] = item.split(" ");
+              return (
+                <div key={item} className="rounded-sm border border-[#e7dcd4] bg-white/70 p-3 sm:rounded-none sm:border-y-0 sm:border-r sm:border-[#e7dcd4] sm:px-5 sm:py-2">
+                  <span className="display-font text-2xl leading-none sm:text-3xl">{name}</span>
+                  <span className="mt-1 block text-[9px] font-semibold uppercase tracking-[.16em] text-muted-ink">{detail.join(" ")}</span>
+                  <span className="mt-1 block text-[10px] font-medium text-terracotta">Clinic credential</span>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </div>
     </header>
   );
 }
