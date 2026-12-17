@@ -46,28 +46,6 @@ export default function Header() {
         </div>
       </div>
 
-      <div className="clinic-proof">
-        <div className="section-wrap clinic-proof-inner">
-          <p className="eyebrow clinic-proof-heading">Clinic information</p>
-          <div className="clinic-proof-grid">
-            <a href={CONTACT.googleListing} target="_blank" rel="noreferrer" className="clinic-proof-original clinic-proof-rating">
-              <span className="clinic-proof-value">5.0 <b>★</b></span>
-              <span className="clinic-proof-label">Google rating</span>
-              <span className="clinic-proof-detail">{BUSINESS.reviews} reviews</span>
-              <span className="clinic-proof-link">View Google listing ↗</span>
-            </a>
-            {BUSINESS.credentials.map((item) => {
-              const [name, ...detail] = item.split(" ");
-              return (
-                <div key={item} className="clinic-proof-original">
-                  <span className="clinic-proof-value">{name}</span>
-                  <span className="clinic-proof-label">{detail.join(" ")}</span>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </div>
     </header>
   );
 }
