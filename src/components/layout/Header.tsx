@@ -21,6 +21,7 @@ export default function Header() {
           <span className="mt-1 text-[9px] font-semibold uppercase tracking-[.2em] text-muted-ink">Dental Hospital</span>
         </a>
         <nav className="flex items-center gap-3 sm:gap-6" aria-label="Main navigation">
+          <a className="hidden text-[10px] font-semibold uppercase tracking-widest text-muted-ink transition hover:text-ink md:inline" href="#reviews">Reviews</a>
           <a className="hidden text-[10px] font-semibold uppercase tracking-widest text-muted-ink transition hover:text-ink md:inline" href="#treatments">Treatments</a>
           <a className="hidden text-[10px] font-semibold uppercase tracking-widest text-muted-ink transition hover:text-ink md:inline" href="#visit">Visit</a>
           <div className="flex items-center gap-1 text-xs" role="group" aria-label="Choose language">
