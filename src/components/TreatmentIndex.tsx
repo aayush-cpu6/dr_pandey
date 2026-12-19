@@ -73,7 +73,7 @@ export default function TreatmentIndex() {
   },[selected]);
   return <section id="treatments" className="treatment-index">
     <div className="treatment-index-head">
-      <div><p className="treatment-kicker">CARE / 01—12</p><h2>{language==="hi"?"उपचार और देखभाल":"Treatments at Dr. Pandey’s"}</h2></div>
+      <div><p className="treatment-kicker">CARE / 01—12</p><h2>{language==="hi"?"उपचार और देखभाल":"Care for every stage of your smile."}</h2></div>
       <p>{language==="hi"?"हर उपचार को वास्तविक 3D मॉडल में देखें। किसी भी कार्ड को चुनें और प्रक्रिया के चरण जानें।":"Explore each treatment through a detailed 3D anatomical model. Open a card to rotate the model and understand the main stages of care."}</p>
     </div>
     <div className="treatment-card-grid">
