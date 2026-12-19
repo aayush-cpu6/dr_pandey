@@ -4,6 +4,7 @@ import { BUSINESS, CONTACT, COPY } from "@/lib/constants";
 import { useLanguage } from "@/components/SiteShell";
 import ToothAnatomy3D from "@/components/ToothAnatomy3D";
 import ToothLab from "@/components/ToothLab";
+import Reviews from "@/components/Reviews";
 import TreatmentIndex from "@/components/TreatmentIndex";
 import TrustStrip from "@/components/TrustStrip";
 import ClinicPlaceholders from "@/components/ClinicPlaceholders";
@@ -69,6 +70,7 @@ export default function Home() {
       {/* Reordered per request: original sections 4 and 5 now lead the content sequence. */}
       <ClinicPlaceholders />
       <RealCases />
+      <Reviews />
       <ToothLab />
       <TreatmentIndex />
       <TrustStrip />
