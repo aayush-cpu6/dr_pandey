@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { createElement, useEffect, useState } from "react";
 import { BUSINESS, CONTACT } from "@/lib/constants";
 
 const needs = [
@@ -13,18 +13,18 @@ const needs = [
 ];
 
 const treatments = [
-  ["01", "General check-ups", "Routine examinations and preventive guidance for teeth and gums."],
-  ["02", "Cleaning & polishing", "Professional removal of plaque and deposits where indicated."],
-  ["03", "Tooth-coloured fillings", "Restoring teeth affected by cavities or minor damage."],
-  ["04", "Root canal treatment", "Treatment for inflammation or infection inside a tooth."],
-  ["05", "Crowns & bridges", "Options to restore damaged teeth or replace missing teeth."],
-  ["06", "Dental implants", "A fixed tooth-replacement option for suitable cases."],
-  ["07", "Braces & aligners", "Orthodontic options to improve tooth alignment and bite."],
-  ["08", "Gum treatment", "Assessment and care for gum inflammation and periodontal concerns."],
-  ["09", "Wisdom tooth care", "Assessment of impacted or troublesome wisdom teeth."],
-  ["10", "Children's dentistry", "Age-appropriate preventive and restorative dental care."],
-  ["11", "Dentures", "Removable options for replacing several or all missing teeth."],
-  ["12", "Smile enhancement", "Discuss cosmetic options based on oral health and suitability."],
+  ["01", "General check-ups", "Routine examinations and preventive guidance for teeth and gums.", "https://cdn.mint.gg/owned-artifacts/c8e45a309eae98ce8acc1789e16b56696e5a71c58723106d1100ed0314c889fb", "Dental teeth model"],
+  ["02", "Cleaning & polishing", "Professional removal of plaque and deposits where indicated.", "https://cdn.mint.gg/owned-artifacts/39369192f3ae6a52b1480e3e94d0b2d29e2d1970ec89ad5b96adcac581d61af3", "Human gums and teeth"],
+  ["03", "Tooth-coloured fillings", "Restoring teeth affected by cavities or minor damage.", "https://cdn.mint.gg/owned-artifacts/6f0e55afc5029687449e14416bfd515ff051f5f3f214606b9054dee28831305a", "Dental filling cavity model"],
+  ["04", "Root canal treatment", "Treatment for inflammation or infection inside a tooth.", "https://cdn.mint.gg/owned-artifacts/e594622fa442baff6830490833521034351207f8aa9d994ee86c280e6585dbfd", "Root canal tooth model"],
+  ["05", "Crowns & bridges", "Options to restore damaged teeth or replace missing teeth.", "https://cdn.mint.gg/owned-artifacts/b8b6726782e4317bfa8220825b473a49fc86e74e1307e100c00973c7028df97d", "Dental crown model"],
+  ["06", "Dental implants", "A fixed tooth-replacement option for suitable cases.", "https://cdn.mint.gg/owned-artifacts/06d1e13fd0ea9344dd06885cd45dcd185255774156fabf1d2d225a5e707f32f3", "Dental implant model"],
+  ["07", "Braces & aligners", "Orthodontic options to improve tooth alignment and bite.", "https://cdn.mint.gg/owned-artifacts/e431e0d297a25e109e18dc0a077ff2461923ca941cbc15953022989ad07ebaaa", "Dental braces model"],
+  ["08", "Gum treatment", "Assessment and care for gum inflammation and periodontal concerns.", "https://cdn.mint.gg/owned-artifacts/2f6fb35c1990ca10eec17cb7d61ee93d852cfd8221d5f9f57c5ca8e649efe959", "Gum disease model"],
+  ["09", "Wisdom tooth care", "Assessment of impacted or troublesome wisdom teeth.", "https://cdn.mint.gg/owned-artifacts/a52a3468bb345e0656104da4a98ce1d1209680cf178d29d80902337630092730", "Human wisdom tooth"],
+  ["10", "Children's dentistry", "Age-appropriate preventive and restorative dental care.", "https://cdn.mint.gg/owned-artifacts/c8e45a309eae98ce8acc1789e16b56696e5a71c58723106d1100ed0314c889fb", "Dental teeth model"],
+  ["11", "Dentures", "Removable options for replacing several or all missing teeth.", "https://cdn.mint.gg/owned-artifacts/e51012a0aea5a1a3b25483d4a8d4ea78a557443274629eed880472e91362c7aa", "Removable partial denture"],
+  ["12", "Smile enhancement", "Discuss cosmetic options based on oral health and suitability.", "https://cdn.mint.gg/owned-artifacts/e8d273d1ee4d95e49b60d2f962cb7c0e6ce100ea34f035493a4e0ccef0652cf8", "Clear teeth aligner"],
 ];
 
 const faqs = [
@@ -37,6 +37,15 @@ const faqs = [
 ];
 
 export default function DentalCareHub() {
+  useEffect(() => {
+    if (document.querySelector('script[data-model-viewer="true"]')) return;
+    const script = document.createElement("script");
+    script.type = "module";
+    script.src = "https://cdn.jsdelivr.net/npm/@google/model-viewer@4.4.0/dist/model-viewer.min.js";
+    script.dataset.modelViewer = "true";
+    document.head.appendChild(script);
+  }, []);
+
   const [selectedNeed, setSelectedNeed] = useState("toothache");
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const selected = needs.find((item) => item.id === selectedNeed) ?? needs[0];
@@ -110,7 +119,33 @@ export default function DentalCareHub() {
             <p>Explore common areas of dental care. The right treatment depends on an individual examination and diagnosis.</p>
           </div>
           <div className="care-treatment-grid">
-            {treatments.map(([number, title, detail]) => <a className="care-treatment-card" href={CONTACT.whatsapp + "?text=" + encodeURIComponent("Hello, I would like to enquire about " + title + " at " + BUSINESS.name + ".")} target="_blank" rel="noreferrer" key={number}><span>{number}</span><h3>{title}</h3><p>{detail}</p><i>Enquire ↗</i></a>)}
+            {treatments.map(([number, title, detail, model, modelName]) => <a className="care-treatment-card" href={CONTACT.whatsapp + "?text=" + encodeURIComponent("Hello, I would like to enquire about " + title + " at " + BUSINESS.name + ".")} target="_blank" rel="noreferrer" key={number}>
+              <span className="care-treatment-number">{number}</span>
+              <span className="care-treatment-visual" aria-hidden="true">
+                {createElement("model-viewer", {
+                  src: model,
+                  alt: modelName,
+                  "auto-rotate": true,
+                  "auto-rotate-delay": "0",
+                  "rotation-per-second": "14deg",
+                  "interaction-prompt": "none",
+                  "camera-controls": false,
+                  "disable-zoom": true,
+                  "loading": "lazy",
+                  "reveal": "auto",
+                  "shadow-intensity": "0.8",
+                  "shadow-softness": "0.9",
+                  "exposure": "1.08",
+                  "tone-mapping": "aces",
+                  "environment-image": "neutral",
+                  "camera-orbit": "0deg 72deg 2.8m",
+                  "field-of-view": "28deg",
+                  style: { display: "block", width: "100%", height: "100%", background: "transparent", pointerEvents: "none", "--poster-color": "transparent" },
+                })}
+                <span className="care-treatment-visual-label">INTERACTIVE 3D STUDY</span>
+              </span>
+              <h3>{title}</h3><p>{detail}</p><i>Enquire ↗</i>
+            </a>)}
           </div>
         </div>
       </section>
