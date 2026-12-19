@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { BUSINESS, CONTACT } from "@/lib/constants";
+import { CONTACT } from "@/lib/constants";
 
 const slides = [
   {
