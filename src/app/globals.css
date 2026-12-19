@@ -446,3 +446,53 @@ p, li, label, input, textarea, select {
 @media(max-width:900px){.reviews-gallery-rail{grid-auto-columns:minmax(230px,calc((100% - 18px)/2))}}
 @media(max-width:600px){.reviews-gallery{padding:55px 0 45px}.reviews-gallery-head{align-items:flex-start;margin-bottom:22px}.reviews-gallery-title{font-size:36px}.reviews-gallery-intro{font-size:12px}.reviews-gallery-controls{gap:6px}.reviews-gallery-controls button{width:36px;height:36px;font-size:19px}.reviews-gallery-rail{grid-auto-columns:minmax(72vw,1fr);gap:13px}.reviews-gallery-media{aspect-ratio:9/13}.reviews-gallery-card-copy{padding:14px}.reviews-gallery-foot{font-size:7px;letter-spacing:.1em}}
 @media(prefers-reduced-motion:reduce){.reviews-gallery-controls button{transition:none}}
+
+
+/* Typography colour refinement: neutral near-black text across the site */
+:root {
+  --ink: #17191B;
+  --muted-ink: #4D5255;
+}
+html, body, main, section { color: #17191B; }
+h1, h2, h3, h4, h5, h6,
+.display-font,
+.reviews-gallery-title,
+.reviews-gallery-card-copy h3,
+.tooth-anatomy-heading h2,
+.tooth-masterpiece-heading,
+.clinic-proof-value,
+.treatment-index-head h2,
+.treatment-explainer h3 {
+  color: #17191B;
+}
+p, li, label, summary,
+.reviews-gallery-intro,
+.reviews-gallery-card-copy > p:last-child,
+.tooth-anatomy-part p,
+.tooth-masterpiece-part p,
+.treatment-index-head > p,
+.treatment-modal-description,
+.treatment-step small,
+.clinic-proof-detail {
+  color: #4D5255;
+}
+.eyebrow, .annotation, .plate-number,
+.tooth-anatomy-kicker, .tooth-masterpiece-topline,
+.tooth-masterpiece-legend-head, .treatment-kicker,
+.treatment-disclaimer, .reviews-gallery-foot {
+  color: #555B5E;
+}
+.treatment-tile-title,
+.treatment-step strong,
+.tooth-anatomy-part strong,
+.tooth-masterpiece-part strong,
+.clinic-proof-original .clinic-proof-value,
+.clinic-proof-link {
+  color: #202326;
+}
+/* Keep text legible on dark/accent surfaces */
+.clinic-ticker, .clinic-ticker *,
+.cta-primary, .cta-primary *,
+.treatment-enquire, .treatment-enquire * {
+  color: #FFFFFF;
+}
