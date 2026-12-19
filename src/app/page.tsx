@@ -12,6 +12,7 @@ import RealCases from "@/components/RealCases";
 import VisitSection from "@/components/VisitSection";
 import AppointmentForm from "@/components/AppointmentForm";
 import PromoCarousel from "@/components/PromoCarousel";
+import DentalCareHub from "@/components/DentalCareHub";
 
 export default function Home() {
   const { language } = useLanguage();
@@ -70,12 +71,12 @@ export default function Home() {
       </div>
 
       {/* Reordered per request: original sections 4 and 5 now lead the content sequence. */}
+      <DentalCareHub />
       <ClinicPlaceholders />
       <RealCases />
       <Reviews />
       <ToothLab />
       <TreatmentIndex />
-      <TrustStrip />
       <VisitSection />
       <AppointmentForm />
     </main>
