@@ -642,3 +642,89 @@ p, li, label, summary,
 .care-faq-item>p{max-width:650px;padding:0 35px 20px 0;color:#656864;font-size:12px;line-height:1.8}
 @media(max-width:900px){.care-treatment-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.care-trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.care-trust-card:nth-child(2){border-right:0}.care-trust-card:nth-child(-n+2){border-bottom:1px solid #dedbd5}}
 @media(max-width:680px){.care-finder-layout,.oral-health-grid,.care-faq-layout{grid-template-columns:1fr}.care-need-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.care-need-card{min-height:155px;padding:14px}.care-need-card strong{margin-top:17px;font-size:18px}.care-finder-result{min-height:250px}.oral-health-art{min-height:280px}.oral-health-rings{width:190px;height:190px;font-size:23px}.oral-health-rings i{font-size:16px}.care-heading-row{display:block}.care-heading-row>p{margin-top:16px}.care-treatment-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.care-treatment-card{min-height:190px;padding:15px}.care-treatment-card h3{font-size:19px}.care-plan-grid,.care-insights-grid{grid-template-columns:1fr}.care-plan-grid article,.care-insights-grid article{min-height:0}.care-trust-card{min-height:190px;padding:17px 14px}.care-trust-card h3{margin-top:30px;font-size:20px}.care-faq-layout h2{font-size:42px}.care-faq-item>button{font-size:16px}}
+
+
+/* Dr. Pandey's Dental Hospital — approved teal / navy / coral palette */
+:root {
+  --enamel: #FFFFFF;
+  --ink: #12263A;
+  --terracotta: #FF7A59;
+  --hairline: #DCE5E8;
+  --muted-ink: #6B7C8C;
+  --surface: #F3FAFA;
+  --clinic-teal: #0E7C86;
+  --clinic-navy: #12263A;
+  --clinic-coral: #FF7A59;
+  --clinic-coral-hover: #E8613E;
+}
+html, body { background: #FFFFFF; color: #12263A; }
+body { color: #12263A; }
+h1,h2,h3,h4,h5,h6,
+.display-font,
+.tooth-anatomy-heading h2,
+.tooth-masterpiece-heading,
+.clinic-proof-value { color: #12263A; }
+p,li,label,input,textarea,select { color: inherit; }
+.eyebrow,.annotation,.plate-number,
+.clinic-proof-heading,.clinic-proof-original .clinic-proof-label,
+.clinic-proof-original .clinic-proof-detail,
+.treatment-index-head>p,.treatment-disclaimer,
+.treatment-modal-description,.treatment-step small,
+.tooth-anatomy-kicker,.tooth-anatomy-part p,
+.tooth-masterpiece-topline,.tooth-masterpiece-legend-head,
+.tooth-masterpiece-part p { color: #6B7C8C; }
+a:not(.cta-primary):not(.cta-secondary):not(.clinic-proof-link) { color: #0E7C86; }
+a:not(.cta-primary):not(.cta-secondary):hover { color: #12263A; }
+button:focus-visible,a:focus-visible,input:focus-visible,
+textarea:focus-visible,select:focus-visible { outline-color: #0E7C86; }
+::selection { background: #0E7C86; color: #FFFFFF; }
+
+/* Primary navigation, icons and moving clinic highlights */
+.site-header a,.site-header button,.site-nav a,
+header nav a { color: #0E7C86; }
+.clinic-ticker { background: #0E7C86; color: #FFFFFF; }
+.clinic-ticker-item i { color: #FFFFFF; }
+.clinic-proof { background: #F3FAFA; border-color: #DCE5E8; }
+.clinic-proof-original { border-color: #DCE5E8; }
+.clinic-proof-original .clinic-proof-value { color: #12263A; }
+.clinic-proof-original .clinic-proof-label,
+.clinic-proof-original .clinic-proof-detail { color: #6B7C8C; }
+.clinic-proof-card:before { background: #0E7C86; }
+.clinic-proof-status i { background: #0E7C86; box-shadow: 0 0 0 3px #E5F3F3; }
+
+/* Coral is reserved for the main booking actions */
+.cta-primary,.treatment-enquire {
+  background: #FF7A59;
+  color: #12263A;
+}
+.cta-primary:hover,.treatment-enquire:hover { background: #E8613E; color: #FFFFFF; }
+.cta-secondary { border-color: #DCE5E8; color: #0E7C86; }
+.cta-secondary:hover { border-color: #0E7C86; background: #F3FAFA; color: #12263A; }
+
+/* White and mint-white section rhythm */
+.treatment-index,.reviews-gallery,.care-hub,
+.visit-section,.real-cases,.trust-section { background: #F3FAFA; color: #12263A; }
+.treatment-index-head h2,.treatment-tile-title,
+.treatment-step strong,.treatment-explainer h3 { color: #12263A; }
+.treatment-tile,.treatment-modal,.tooth-anatomy-card { background: #FFFFFF; }
+.treatment-tile { border-color: #DCE5E8; }
+.treatment-tile:hover { border-color: #0E7C86; }
+.treatment-tile:before { background: #0E7C86; }
+.treatment-tile-cta span,.treatment-step.is-active>span:first-child,
+.treatment-step.is-active i { color: #0E7C86; }
+.treatment-step.is-active strong { color: #12263A; }
+.tooth-stage,.tooth-masterpiece-stage,.tooth-anatomy-viewer,
+.treatment-model-wrap { background: #FFFFFF; }
+.tooth-masterpiece-topline,.tooth-masterpiece-legend { border-color: #DCE5E8; }
+.tooth-callout i { background: #E5F3F3; color: #0E7C86; }
+.tooth-masterpiece-part>span,.tooth-anatomy-number { color: #0E7C86; }
+.tooth-masterpiece-part strong,.tooth-anatomy-part strong { color: #12263A; }
+.tooth-masterpiece-foot a,.tooth-anatomy-foot a { color: #0E7C86; }
+.reviews-gallery { border-color: #DCE5E8; }
+footer,.site-footer { background: #12263A; color: #FFFFFF; }
+footer h2,footer h3,footer p,footer a,.site-footer h2,
+.site-footer h3,.site-footer p,.site-footer a { color: #FFFFFF; }
+footer a:hover,.site-footer a:hover { color: #FF7A59; }
+@media (prefers-reduced-motion: reduce) {
+  .clinic-ticker-track { animation: none; }
+}
