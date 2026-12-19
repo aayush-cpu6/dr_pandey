@@ -422,3 +422,27 @@ p, li, label, input, textarea, select {
 .tooth-anatomy-viewer,
 .treatment-modal,
 .treatment-model-wrap { background-color: #FFFFFF; }
+
+
+/* Patient reviews — horizontal editorial video carousel */
+.reviews-gallery{padding:76px 0 66px;background:#fff;border-top:1px solid #e8ece7;border-bottom:1px solid #e8ece7;overflow:hidden}
+.reviews-gallery-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:30px}
+.reviews-gallery-title{max-width:760px;margin:12px 0 0;color:#1e2c25;font-size:clamp(32px,5vw,58px);font-weight:700;line-height:1.04;letter-spacing:-.055em}
+.reviews-gallery-intro{max-width:580px;margin:13px 0 0;color:#59675d;font-size:13px;line-height:1.7}
+.reviews-gallery-controls{display:flex;flex:none;gap:10px;padding-bottom:3px}
+.reviews-gallery-controls button{display:grid;width:44px;height:44px;place-items:center;border:1px solid #dce4dc;border-radius:50%;background:#fff;color:#263b34;font-size:23px;line-height:1;transition:background .2s,border-color .2s,color .2s}
+.reviews-gallery-controls button:hover{border-color:#263b34;background:#263b34;color:#fff}
+.reviews-gallery-rail{display:grid;grid-auto-columns:minmax(230px,calc((100% - 54px)/4));grid-auto-flow:column;gap:18px;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px 1px 12px}
+.reviews-gallery-rail::-webkit-scrollbar{display:none}
+.reviews-gallery-card{min-width:0;overflow:hidden;border:1px solid #e3e9e2;border-radius:11px;background:#fff;scroll-snap-align:start;box-shadow:0 7px 24px rgba(38,59,52,.045)}
+.reviews-gallery-media{position:relative;aspect-ratio:9/12;overflow:hidden;background:#17251f}
+.reviews-gallery-media video{display:block;width:100%;height:100%;object-fit:cover;background:#17251f}
+.reviews-gallery-index{position:absolute;top:12px;left:12px;display:grid;width:30px;height:30px;place-items:center;border:1px solid rgba(255,255,255,.5);border-radius:50%;background:rgba(24,38,31,.55);color:#fff;font-size:9px;font-weight:750;letter-spacing:.08em;pointer-events:none}
+.reviews-gallery-card-copy{padding:17px 17px 19px}
+.reviews-gallery-label{margin:0;color:#b9785f;font-size:8px;font-weight:800;letter-spacing:.17em}
+.reviews-gallery-card-copy h3{margin:8px 0 0;color:#263b34;font-size:17px;font-weight:700;letter-spacing:-.025em}
+.reviews-gallery-card-copy>p:last-child{margin:7px 0 0;color:#647168;font-size:11px;line-height:1.6}
+.reviews-gallery-foot{display:flex;justify-content:space-between;gap:16px;margin-top:16px;padding-top:14px;border-top:1px solid #e8ece7;color:#8a968d;font-size:8px;font-weight:750;letter-spacing:.14em}
+@media(max-width:900px){.reviews-gallery-rail{grid-auto-columns:minmax(230px,calc((100% - 18px)/2))}}
+@media(max-width:600px){.reviews-gallery{padding:55px 0 45px}.reviews-gallery-head{align-items:flex-start;margin-bottom:22px}.reviews-gallery-title{font-size:36px}.reviews-gallery-intro{font-size:12px}.reviews-gallery-controls{gap:6px}.reviews-gallery-controls button{width:36px;height:36px;font-size:19px}.reviews-gallery-rail{grid-auto-columns:minmax(72vw,1fr);gap:13px}.reviews-gallery-media{aspect-ratio:9/13}.reviews-gallery-card-copy{padding:14px}.reviews-gallery-foot{font-size:7px;letter-spacing:.1em}}
+@media(prefers-reduced-motion:reduce){.reviews-gallery-controls button{transition:none}}
