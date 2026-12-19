@@ -70,11 +70,11 @@ export default function Home() {
 
       {/* Reordered per request: original sections 4 and 5 now lead the content sequence. */}
       <DentalCareHub />
+      <TreatmentIndex />
       <ClinicPlaceholders />
       <RealCases />
       <Reviews />
       <ToothLab />
-      <TreatmentIndex />
       <VisitSection />
       <AppointmentForm />
     </main>
