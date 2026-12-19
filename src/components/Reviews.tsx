@@ -1,39 +1,49 @@
 "use client";
 
+import { useRef } from "react";
+
 const videos = [
   {
     src: "/videos/patient-story-1.mp4",
     title: "Patient experience",
-    description: "A patient shares their experience and smile transformation.",
-    duration: "Video 01",
+    description: "A patient shares their experience at Dr. Pandey's Dental Hospital.",
+    label: "PATIENT STORY 01",
   },
   {
     src: "/videos/patient-story-2.mp4",
     title: "Treatment journey",
-    description: "A patient story featuring a dental treatment journey.",
-    duration: "Video 02",
+    description: "A patient story from their dental care journey.",
+    label: "PATIENT STORY 02",
   },
 ];
 
 export default function Reviews() {
+  const rail = useRef<HTMLDivElement>(null);
+  const move = (direction: -1 | 1) => {
+    if (!rail.current) return;
+    rail.current.scrollBy({ left: direction * Math.min(rail.current.clientWidth * 0.78, 620), behavior: "smooth" });
+  };
+
   return (
-    <section id="reviews" className="border-y border-hairline bg-[#F7F9F6] py-20 md:py-28">
+    <section id="reviews" className="reviews-gallery">
       <div className="section-wrap">
-        <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
+        <div className="reviews-gallery-head">
           <div>
             <p className="eyebrow text-terracotta">Patient stories · Video reviews</p>
-            <h2 className="mt-4 text-5xl font-semibold tracking-tight text-[#1E2C25] sm:text-6xl">Hear it from our patients.</h2>
+            <h2 className="reviews-gallery-title">Real voices. Real experiences.</h2>
+            <p className="reviews-gallery-intro">Get to know the experiences patients have shared with Dr. Pandey's Dental Hospital.</p>
           </div>
-          <p className="max-w-md text-sm leading-7 text-muted-ink">
-            Real patient experiences from Dr. Pandey&apos;s Dental Hospital. Watch their stories and treatment journeys.
-          </p>
+          <div className="reviews-gallery-controls" aria-label="Review gallery controls">
+            <button type="button" onClick={() => move(-1)} aria-label="Scroll reviews left">←</button>
+            <button type="button" onClick={() => move(1)} aria-label="Scroll reviews right">→</button>
+          </div>
         </div>
-        <div className="mt-10 grid gap-6 md:grid-cols-2">
-          {videos.map((video) => (
-            <article key={video.src} className="overflow-hidden border border-hairline bg-white">
-              <div className="relative aspect-[9/16] max-h-[620px] bg-[#17251F]">
+
+        <div className="reviews-gallery-rail" ref={rail}>
+          {videos.map((video, index) => (
+            <article className="reviews-gallery-card" key={video.src}>
+              <div className="reviews-gallery-media">
                 <video
-                  className="h-full w-full object-contain"
                   controls
                   playsInline
                   preload="metadata"
@@ -42,18 +52,20 @@ export default function Reviews() {
                   <source src={video.src} type="video/mp4" />
                   Your browser does not support the video element.
                 </video>
+                <span className="reviews-gallery-index">{String(index + 1).padStart(2, "0")}</span>
               </div>
-              <div className="p-5 sm:p-6">
-                <p className="text-[10px] font-semibold uppercase tracking-[.18em] text-terracotta">{video.duration}</p>
-                <h3 className="mt-2 text-xl font-semibold tracking-tight text-[#1E2C25]">{video.title}</h3>
-                <p className="mt-2 text-sm leading-6 text-muted-ink">{video.description}</p>
+              <div className="reviews-gallery-card-copy">
+                <p className="reviews-gallery-label">{video.label}</p>
+                <h3>{video.title}</h3>
+                <p>{video.description}</p>
               </div>
             </article>
           ))}
         </div>
-        <p className="mt-5 text-[10px] leading-5 text-muted-ink">
-          Patient videos are shared for informational purposes. Individual treatment experiences and results may vary.
-        </p>
+        <div className="reviews-gallery-foot">
+          <span>DR. PANDEY'S DENTAL HOSPITAL</span>
+          <span>INDIVIDUAL EXPERIENCES MAY VARY</span>
+        </div>
       </div>
     </section>
   );
