@@ -728,3 +728,73 @@ footer a:hover,.site-footer a:hover { color: #FF7A59; }
 @media (prefers-reduced-motion: reduce) {
   .clinic-ticker-track { animation: none; }
 }
+
+
+/* Remove the old beige / cream / tan styling throughout the site */
+.promo-carousel,
+.promo-art,
+.care-finder-section,
+.oral-health-feature,
+.oral-health-art,
+.care-treatments-section,
+.care-faq-section,
+.care-insights-grid article {
+  background: #FFFFFF !important;
+  color: #12263A;
+}
+.promo-art,
+.oral-health-art {
+  background-image: none !important;
+}
+.promo-doctor-seal,
+.promo-location-mark {
+  background: #F3FAFA !important;
+  border-color: #DCE5E8 !important;
+  color: #12263A !important;
+  box-shadow: none !important;
+}
+.promo-action,
+.promo-arrows button:hover,
+.promo-dots button[aria-current="true"] {
+  background: #0E7C86 !important;
+  border-color: #0E7C86 !important;
+  color: #FFFFFF !important;
+}
+.promo-action:hover {
+  background: #12263A !important;
+  border-color: #12263A !important;
+}
+.promo-dots button { background: #6B7C8C !important; }
+.promo-arrows button {
+  border-color: #DCE5E8 !important;
+  background: #FFFFFF !important;
+  color: #12263A !important;
+}
+.promo-arrows button:hover { background: #0E7C86 !important; color: #FFFFFF !important; }
+.care-finder-result,.care-plans-section {
+  background: #12263A !important;
+  color: #FFFFFF !important;
+}
+.care-finder-result .cta-primary {
+  background: #FF7A59 !important;
+  color: #12263A !important;
+}
+.care-treatment-card,.care-need-card,.care-insights-grid article {
+  border-color: #DCE5E8 !important;
+}
+.care-treatment-card:hover,.care-need-card:hover {
+  border-color: #0E7C86 !important;
+}
+.care-insights-grid article { border-top-color: #0E7C86 !important; }
+.promo-carousel h1,.promo-carousel h2,.promo-carousel h3,
+.care-finder-section h1,.care-finder-section h2,.care-finder-section h3,
+.oral-health-feature h1,.oral-health-feature h2,.oral-health-feature h3,
+.care-treatments-section h1,.care-treatments-section h2,.care-treatments-section h3,
+.care-faq-section h1,.care-faq-section h2,.care-faq-section h3,
+.care-insights-section h1,.care-insights-section h2,.care-insights-section h3 {
+  color: #12263A !important;
+}
+.promo-carousel p,.care-finder-section p,.oral-health-feature p,
+.care-treatments-section p,.care-faq-section p,.care-insights-section p {
+  color: #6B7C8C;
+}
