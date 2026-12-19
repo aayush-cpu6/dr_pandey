@@ -369,3 +369,56 @@ html, body, main, section, .tooth-stage, .case-placeholder,
  .clinic-proof-original:nth-last-child(-n+2){border-bottom:0}
  .clinic-proof-original .clinic-proof-value{font-size:27px}
 }
+
+
+/* Site-wide brighter, higher-contrast typography refresh */
+:root {
+  --enamel: #FFFFFF;
+  --ink: #1E2C25;
+  --muted-ink: #4F5E54;
+  --hairline: #D9E0D9;
+  --surface: #F7F9F6;
+}
+html, body, main, section { color: var(--ink); }
+body, body *:not(.hindi-font):not(svg):not(path) {
+  font-family: var(--font-inter), "Arial", sans-serif;
+}
+.display-font,
+.tooth-anatomy-heading h2,
+.tooth-masterpiece-heading,
+.clinic-proof-value,
+.treatment-glyph {
+  font-family: var(--font-inter), "Arial", sans-serif !important;
+}
+h1, h2, h3, h4, h5, h6 {
+  color: #1E2C25;
+  font-weight: 650;
+  letter-spacing: -.035em;
+}
+p, li, label, input, textarea, select {
+  color: inherit;
+}
+.eyebrow, .annotation, .plate-number {
+  color: #526158;
+}
+.tooth-anatomy-kicker,
+.tooth-masterpiece-topline,
+.tooth-masterpiece-legend-head,
+.tooth-masterpiece-part p,
+.tooth-anatomy-part p,
+.treatment-index-head>p,
+.treatment-kicker,
+.treatment-disclaimer,
+.treatment-modal-description,
+.treatment-step small {
+  color: #59675D;
+}
+.clinic-ticker { background: #1E382C; }
+.treatment-tile { color: #1E2C25; }
+.treatment-tile-title,
+.treatment-step strong { color: #263B30; }
+.tooth-masterpiece-stage,
+.tooth-anatomy-card,
+.tooth-anatomy-viewer,
+.treatment-modal,
+.treatment-model-wrap { background-color: #FFFFFF; }
