@@ -6,7 +6,7 @@ const videos = [
   {
     src: "/videos/patient-story-1.mp4",
     title: "Patient experience",
-    description: "A patient shares their experience at Dr. Pandey's Dental Hospital.",
+    description: "A patient shares their experience at Dr. Pandey&apos;s Dental Hospital.",
     label: "PATIENT STORY 01",
   },
   {
@@ -31,7 +31,7 @@ export default function Reviews() {
           <div>
             <p className="eyebrow text-terracotta">Patient stories · Video reviews</p>
             <h2 className="reviews-gallery-title">Real voices. Real experiences.</h2>
-            <p className="reviews-gallery-intro">Get to know the experiences patients have shared with Dr. Pandey's Dental Hospital.</p>
+            <p className="reviews-gallery-intro">Get to know the experiences patients have shared with Dr. Pandey&apos;s Dental Hospital.</p>
           </div>
           <div className="reviews-gallery-controls" aria-label="Review gallery controls">
             <button type="button" onClick={() => move(-1)} aria-label="Scroll reviews left">←</button>
@@ -63,7 +63,7 @@ export default function Reviews() {
           ))}
         </div>
         <div className="reviews-gallery-foot">
-          <span>DR. PANDEY'S DENTAL HOSPITAL</span>
+          <span>DR. PANDEY&apos;S DENTAL HOSPITAL</span>
           <span>INDIVIDUAL EXPERIENCES MAY VARY</span>
         </div>
       </div>
