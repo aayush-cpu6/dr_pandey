@@ -568,3 +568,77 @@ p, li, label, summary,
  .promo-controls{right:18px;bottom:12px;left:18px}
 }
 @media(prefers-reduced-motion:reduce){.promo-copy,.promo-tooth{animation:none}}
+/* General dental-care homepage modules */
+.care-finder-section,.care-trust-section,.care-treatments-section,.care-plans-section,.care-insights-section,.care-faq-section{padding:clamp(64px,8vw,112px) 0}
+.care-finder-section{background:#f5f3ef}
+.care-section-heading{max-width:760px;margin-bottom:38px}
+.care-section-heading h2,.care-faq-layout h2{margin:13px 0 14px;color:#17191b;font-family:Georgia,serif;font-size:clamp(36px,5vw,62px);font-weight:400;line-height:1.02;letter-spacing:-.045em}
+.care-section-heading>p:last-child,.care-faq-layout>div:first-child>p:not(.eyebrow){max-width:620px;color:#5d6061;font-size:14px;line-height:1.8}
+.care-finder-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.7fr);gap:18px;align-items:stretch}
+.care-need-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.care-need-card{position:relative;display:flex;min-height:174px;flex-direction:column;align-items:flex-start;border:1px solid #dedbd5;background:#fff;padding:18px;text-align:left;transition:border-color .2s,transform .2s,box-shadow .2s}
+.care-need-card:hover{transform:translateY(-3px);border-color:#a66c56;box-shadow:0 12px 28px rgba(35,30,25,.06)}
+.care-need-card.is-selected{border-color:#17191b;box-shadow:inset 0 3px #17191b}
+.care-need-number,.care-need-card i{color:#a56c55;font-size:10px;font-style:normal;font-weight:800;letter-spacing:.12em}
+.care-need-card strong{margin-top:22px;color:#17191b;font-family:Georgia,serif;font-size:20px;font-weight:400}
+.care-need-card>span:nth-of-type(2){margin-top:7px;color:#777875;font-size:11px;line-height:1.6}
+.care-need-card i{position:absolute;right:16px;top:16px}
+.care-finder-result{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;background:#202522;padding:clamp(22px,3vw,36px);color:#fff}
+.care-finder-result>.eyebrow{color:#d2a58e;font-size:9px;letter-spacing:.15em}
+.care-result-title{margin:18px 0 8px;font-family:Georgia,serif;font-size:clamp(28px,3vw,38px);line-height:1.05}
+.care-finder-result>p:not(.care-result-title){color:#d0d2ce;font-size:12px;line-height:1.7}
+.care-finder-result .cta-primary{margin-top:22px;background:#b77b62;color:#fff}
+.care-finder-result small{margin-top:16px;color:#bfc3be;font-size:9px;line-height:1.6}
+.oral-health-feature{overflow:hidden;background:#e9e3d9}
+.oral-health-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(36px,7vw,100px);padding-top:clamp(52px,7vw,90px);padding-bottom:clamp(52px,7vw,90px)}
+.oral-health-art{position:relative;display:flex;min-height:360px;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(circle at 50% 45%,#fffdf7 0,#e6d9c9 60%,#cbb49f 100%)}
+.oral-health-art>span{position:absolute;top:20px;left:22px;color:#9d705b;font-size:10px;letter-spacing:.15em}
+.oral-health-rings{display:flex;width:245px;height:245px;flex-direction:column;align-items:center;justify-content:center;border:1px solid rgba(127,89,65,.45);border-radius:50%;outline:1px solid rgba(127,89,65,.25);outline-offset:13px;color:#242622;font-family:Georgia,serif;font-size:28px;line-height:1.15;letter-spacing:.04em}
+.oral-health-rings i{color:#a36e55;font-size:19px;font-style:italic}
+.oral-health-art>small{position:absolute;right:20px;bottom:18px;color:#786d61;font-size:8px;letter-spacing:.17em}
+.oral-health-copy h2{margin:15px 0 20px;color:#17191b;font-family:Georgia,serif;font-size:clamp(35px,4.5vw,58px);font-weight:400;line-height:1.02;letter-spacing:-.045em}
+.oral-health-copy>p:not(.eyebrow){max-width:520px;color:#565a58;font-size:13px;line-height:1.9}
+.text-link{display:inline-block;margin-top:22px;border-bottom:1px solid #a66c56;padding-bottom:5px;color:#262724;font-size:11px;font-weight:750}
+.care-trust-section{background:#fff}
+.care-trust-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #dedbd5;border-bottom:1px solid #dedbd5}
+.care-trust-card{min-height:210px;padding:24px 20px;border-right:1px solid #dedbd5}
+.care-trust-card:last-child{border-right:0}
+.care-trust-card>span,.care-treatment-card>span{color:#a66c56;font-size:10px;font-weight:800;letter-spacing:.15em}
+.care-trust-card h3{margin:40px 0 10px;color:#17191b;font-family:Georgia,serif;font-size:22px;font-weight:400}
+.care-trust-card p,.care-treatment-card p{color:#686b68;font-size:11px;line-height:1.8}
+.care-treatments-section{background:#f5f3ef}
+.care-heading-row{display:flex;max-width:none;align-items:flex-end;justify-content:space-between;gap:35px}
+.care-heading-row>p{max-width:360px;margin-bottom:5px;color:#656864;font-size:12px;line-height:1.8}
+.care-treatment-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.care-treatment-card{display:flex;min-height:205px;flex-direction:column;align-items:flex-start;border:1px solid #e1ddd6;background:#fff;padding:20px;transition:transform .2s,border-color .2s}
+.care-treatment-card:hover{transform:translateY(-3px);border-color:#a66c56}
+.care-treatment-card h3{margin:27px 0 8px;color:#17191b;font-family:Georgia,serif;font-size:21px;font-weight:400}
+.care-treatment-card p{flex:1}
+.care-treatment-card i{margin-top:15px;color:#9b624e;font-size:9px;font-style:normal;font-weight:800;letter-spacing:.08em}
+.care-plans-section{background:#222724;color:#fff}
+.care-plans-section .care-section-heading h2{color:#fff}
+.care-plans-section .care-section-heading>p:last-child{color:#c4c8c3}
+.care-plan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.care-plan-grid article{min-height:250px;border:1px solid #59605a;padding:25px}
+.care-plan-grid article>span,.care-insights-grid article>span{color:#d1a28b;font-size:9px;font-weight:800;letter-spacing:.15em}
+.care-plan-grid h3{margin:30px 0 17px;color:#fff;font-family:Georgia,serif;font-size:27px;font-weight:400}
+.care-plan-grid ul{display:grid;gap:10px;padding:0;list-style:none}
+.care-plan-grid li{color:#d0d3cf;font-size:11px;line-height:1.7}
+.care-plan-grid li:before{content:"— ";color:#d1a28b}
+.care-insights-section{background:#fff}
+.care-insights-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.care-insights-grid article{min-height:225px;border-top:2px solid #a66c56;background:#f7f5f1;padding:23px}
+.care-insights-grid article h3{margin:30px 0 12px;color:#17191b;font-family:Georgia,serif;font-size:25px;font-weight:400;line-height:1.1}
+.care-insights-grid article p{color:#656864;font-size:11px;line-height:1.8}
+.care-disclaimer{margin-top:18px;color:#858680;font-size:9px;line-height:1.6}
+.care-faq-section{background:#f5f3ef}
+.care-faq-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:clamp(35px,7vw,100px)}
+.care-faq-layout>div:first-child>p:not(.eyebrow){margin-bottom:22px}
+.care-faq-layout .cta-primary{display:inline-flex;margin-top:22px}
+.care-faq-list{border-top:1px solid #d8d4cd}
+.care-faq-item{border-bottom:1px solid #d8d4cd}
+.care-faq-item>button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:20px;padding:20px 0;color:#17191b;text-align:left;font-family:Georgia,serif;font-size:18px}
+.care-faq-item>button i{color:#a66c56;font-size:22px;font-style:normal}
+.care-faq-item>p{max-width:650px;padding:0 35px 20px 0;color:#656864;font-size:12px;line-height:1.8}
+@media(max-width:900px){.care-treatment-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.care-trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.care-trust-card:nth-child(2){border-right:0}.care-trust-card:nth-child(-n+2){border-bottom:1px solid #dedbd5}}
+@media(max-width:680px){.care-finder-layout,.oral-health-grid,.care-faq-layout{grid-template-columns:1fr}.care-need-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.care-need-card{min-height:155px;padding:14px}.care-need-card strong{margin-top:17px;font-size:18px}.care-finder-result{min-height:250px}.oral-health-art{min-height:280px}.oral-health-rings{width:190px;height:190px;font-size:23px}.oral-health-rings i{font-size:16px}.care-heading-row{display:block}.care-heading-row>p{margin-top:16px}.care-treatment-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.care-treatment-card{min-height:190px;padding:15px}.care-treatment-card h3{font-size:19px}.care-plan-grid,.care-insights-grid{grid-template-columns:1fr}.care-plan-grid article,.care-insights-grid article{min-height:0}.care-trust-card{min-height:190px;padding:17px 14px}.care-trust-card h3{margin-top:30px;font-size:20px}.care-faq-layout h2{font-size:42px}.care-faq-item>button{font-size:16px}}
