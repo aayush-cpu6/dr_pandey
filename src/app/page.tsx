@@ -11,7 +11,6 @@ import ClinicPlaceholders from "@/components/ClinicPlaceholders";
 import RealCases from "@/components/RealCases";
 import VisitSection from "@/components/VisitSection";
 import AppointmentForm from "@/components/AppointmentForm";
-import PromoCarousel from "@/components/PromoCarousel";
 import DentalCareHub from "@/components/DentalCareHub";
 
 export default function Home() {
@@ -43,7 +42,6 @@ export default function Home() {
   return (
     <main id="top">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
-      <PromoCarousel />
       <section className="section-wrap grid min-h-[680px] items-center gap-8 py-14 md:min-h-[760px] md:grid-cols-[1fr_1fr] md:gap-12 md:py-20">
         <div className="relative z-10">
           <p className="eyebrow text-terracotta">{c.eyebrow}</p>
