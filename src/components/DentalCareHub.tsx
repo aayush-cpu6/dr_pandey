@@ -132,7 +132,7 @@ export default function DentalCareHub() {
           <div className="care-insights-grid">
             <article><span>GUIDE 01 · PREVENTION</span><h3>Why regular dental check-ups matter</h3><p>Some dental concerns develop without obvious symptoms. Routine visits can help identify changes and discuss preventive steps.</p></article>
             <article><span>GUIDE 02 · DAILY CARE</span><h3>Brushing without damaging your gums</h3><p>Use a soft-bristled brush, gentle pressure and small movements. Ask your dentist to demonstrate a technique suited to you.</p></article>
-            <article><span>GUIDE 03 · CHILDREN</span><h3>Building healthy habits early</h3><p>Make brushing part of a child's daily routine and seek age-appropriate dental guidance as their teeth develop.</p></article>
+            <article><span>GUIDE 03 · CHILDREN</span><h3>Building healthy habits early</h3><p>Make brushing part of a child&apos;s daily routine and seek age-appropriate dental guidance as their teeth develop.</p></article>
           </div>
           <p className="care-disclaimer">These guides are for general education and do not replace professional diagnosis or personalised dental advice.</p>
         </div>
