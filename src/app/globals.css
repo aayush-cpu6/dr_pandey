@@ -496,3 +496,14 @@ p, li, label, summary,
 .treatment-enquire, .treatment-enquire * {
   color: #FFFFFF;
 }
+
+
+/* Moving announcement strip: switch from green to black */
+.clinic-ticker {
+  background: #111111 !important;
+  color: #FFFFFF !important;
+}
+.clinic-ticker .clinic-ticker-item,
+.clinic-ticker .clinic-ticker-item span {
+  color: #FFFFFF !important;
+}
