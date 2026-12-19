@@ -112,44 +112,6 @@ export default function DentalCareHub() {
         </div>
       </section>
 
-      <section id="treatments" className="care-treatments-section">
-        <div className="section-wrap">
-          <div className="care-section-heading care-heading-row">
-            <div><p className="eyebrow text-terracotta">DENTAL SERVICES</p><h2 className="display-font">Care for every stage of your smile.</h2></div>
-            <p>Explore common areas of dental care. The right treatment depends on an individual examination and diagnosis.</p>
-          </div>
-          <div className="care-treatment-grid">
-            {treatments.map(([number, title, detail, model, modelName]) => <a className="care-treatment-card" href={CONTACT.whatsapp + "?text=" + encodeURIComponent("Hello, I would like to enquire about " + title + " at " + BUSINESS.name + ".")} target="_blank" rel="noreferrer" key={number}>
-              <span className="care-treatment-number">{number}</span>
-              <span className="care-treatment-visual" aria-hidden="true">
-                {createElement("model-viewer", {
-                  src: model,
-                  alt: modelName,
-                  "auto-rotate": true,
-                  "auto-rotate-delay": "0",
-                  "rotation-per-second": "14deg",
-                  "interaction-prompt": "none",
-                  "camera-controls": false,
-                  "disable-zoom": true,
-                  "loading": "lazy",
-                  "reveal": "auto",
-                  "shadow-intensity": "0.8",
-                  "shadow-softness": "0.9",
-                  "exposure": "1.08",
-                  "tone-mapping": "aces",
-                  "environment-image": "neutral",
-                  "camera-orbit": "0deg 72deg 2.8m",
-                  "field-of-view": "28deg",
-                  style: { display: "block", width: "100%", height: "100%", background: "transparent", pointerEvents: "none", "--poster-color": "transparent" },
-                })}
-                <span className="care-treatment-visual-label">INTERACTIVE 3D STUDY</span>
-              </span>
-              <h3>{title}</h3><p>{detail}</p><i>Enquire ↗</i>
-            </a>)}
-          </div>
-        </div>
-      </section>
-
       <section id="dental-health" className="care-plans-section">
         <div className="section-wrap">
           <div className="care-section-heading"><p className="eyebrow text-terracotta">PREVENTIVE DENTAL CARE</p><h2 className="display-font">Make oral health part of your routine.</h2><p>Ask the clinic about a preventive-care schedule that suits your age, dental history and needs.</p></div>
