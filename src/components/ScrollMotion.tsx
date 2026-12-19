@@ -12,7 +12,7 @@ export default function ScrollMotion() {
     const context = gsap.context(() => {
       const sections = gsap.utils.toArray<HTMLElement>("main > section");
       sections.forEach((section) => {
-        const targets = section.querySelectorAll<HTMLElement>("h1, h2, .eyebrow, p, .tooth-stage, form, iframe");
+        const targets = section.querySelectorAll<HTMLElement>("h1, h2, .eyebrow, p, .tooth-stage, form, iframe, .care-treatment-card");
         if (!targets.length) return;
         gsap.fromTo(targets,
           { autoAlpha: 0, y: 16 },
