@@ -507,3 +507,64 @@ p, li, label, summary,
 .clinic-ticker .clinic-ticker-item span {
   color: #FFFFFF !important;
 }
+
+
+/* Personalised promotional carousel — Dr. Pandey's Dental Hospital */
+.promo-carousel{position:relative;overflow:hidden;background:#f4f0e9;border-bottom:1px solid #e7e0d7}
+.promo-carousel-inner{position:relative;display:grid;min-height:clamp(360px,39vw,510px);grid-template-columns:minmax(0,1fr) minmax(340px,.92fr);align-items:stretch;max-width:1500px;margin:0 auto;padding:0 clamp(24px,6vw,96px)}
+.promo-copy{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:54px 20px 72px 0;animation:promo-copy-in .55s ease both}
+.promo-eyebrow{margin:0;color:#9b624e;font-size:9px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}
+.promo-index{margin:24px 0 9px;color:#a36d56;font-size:10px;font-weight:800;letter-spacing:.15em}
+.promo-index span{color:#88847d;font-weight:600}
+.promo-copy h2{max-width:690px;margin:0;color:#17191b;font-size:clamp(38px,5.3vw,76px);font-weight:720;line-height:.99;letter-spacing:-.065em}
+.promo-description{max-width:490px;margin:20px 0 0;color:#4d5255;font-size:14px;line-height:1.8}
+.promo-action{display:inline-flex;align-items:center;gap:22px;margin-top:27px;padding:14px 21px;border:1px solid #17191b;background:#17191b;color:#fff;font-size:11px;font-weight:750;letter-spacing:.04em;transition:background .2s,color .2s}
+.promo-action:hover{background:#b9785f;border-color:#b9785f;color:#fff}
+.promo-action span{font-size:17px}
+.promo-tag{margin:28px 0 0;color:#77766f;font-size:8px;font-weight:800;letter-spacing:.16em}
+.promo-art{position:relative;isolation:isolate;display:flex;min-height:360px;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(135deg,#e8dfd1 0%,#f8f5ef 48%,#d9c8b6 100%)}
+.promo-art:before{position:absolute;z-index:-1;inset:10% 8%;border:1px solid rgba(147,112,84,.22);content:""}
+.promo-art-orbit{position:absolute;z-index:-1;left:50%;top:47%;width:74%;aspect-ratio:1;transform:translate(-50%,-50%);border:1px solid rgba(154,119,89,.25);border-radius:50%}
+.promo-art-orbit-two{width:54%;border-style:dashed;opacity:.7}
+.promo-tooth{position:relative;z-index:1;width:min(48%,260px);height:auto;filter:drop-shadow(0 22px 18px rgba(64,46,32,.16));animation:promo-float 5s ease-in-out infinite}
+.promo-art-caption{position:absolute;right:24px;bottom:25px;left:24px;display:flex;flex-direction:column;gap:5px;border-top:1px solid rgba(112,91,72,.24);padding-top:12px}
+.promo-art-caption strong{color:#292724;font-family:var(--font-inter),Arial,sans-serif;font-size:11px;letter-spacing:.16em}
+.promo-art-caption span{color:#625e57;font-size:10px}
+.promo-art-number{position:absolute;top:22px;right:24px;color:#80786e;font-size:8px;font-weight:800;letter-spacing:.17em}
+.promo-doctor-seal{position:relative;z-index:1;display:flex;width:clamp(190px,22vw,285px);aspect-ratio:1;flex-direction:column;align-items:center;justify-content:center;border:1px solid rgba(155,98,78,.55);border-radius:50%;background:radial-gradient(circle,#fffdfa 0%,#eee3d5 70%,#d9c8b6 100%);box-shadow:0 24px 50px rgba(70,48,31,.13);color:#272522}
+.promo-doctor-seal:before,.promo-doctor-seal:after{position:absolute;inset:12px;border:1px solid rgba(155,98,78,.34);border-radius:50%;content:""}
+.promo-doctor-seal:after{inset:22px;border-style:dashed;opacity:.7}
+.promo-doctor-seal span{font-size:10px;font-weight:800;letter-spacing:.2em}
+.promo-doctor-seal strong{font-family:Georgia,serif;font-size:clamp(68px,9vw,112px);font-weight:500;line-height:1}
+.promo-doctor-seal small{color:#9b624e;font-size:10px;font-weight:800;letter-spacing:.22em}
+.promo-location-mark{position:relative;z-index:1;display:flex;width:clamp(190px,22vw,285px);aspect-ratio:1;flex-direction:column;align-items:center;justify-content:center;border:1px solid rgba(155,98,78,.38);border-radius:50%;background:radial-gradient(circle,#fffdfa 0%,#eee3d5 72%,#d9c8b6 100%);box-shadow:0 24px 50px rgba(70,48,31,.12);color:#292724}
+.promo-location-mark span{color:#a76e55;font-size:62px;line-height:1}
+.promo-location-mark strong{margin-top:8px;font-family:Georgia,serif;font-size:clamp(22px,3vw,36px);font-weight:500;line-height:.95;text-align:center;letter-spacing:.05em}
+.promo-controls{position:absolute;z-index:3;right:clamp(24px,6vw,96px);bottom:18px;left:clamp(24px,6vw,96px);display:flex;align-items:center;justify-content:space-between;pointer-events:none}
+.promo-dots,.promo-arrows{display:flex;align-items:center;gap:8px;pointer-events:auto}
+.promo-dots button{width:7px;height:7px;padding:0;border:0;border-radius:99px;background:#b9b0a4;transition:width .2s,background .2s}
+.promo-dots button[aria-current="true"]{width:25px;background:#17191b}
+.promo-arrows button{display:grid;width:35px;height:35px;place-items:center;border:1px solid rgba(23,25,27,.3);border-radius:50%;background:rgba(255,255,255,.7);color:#17191b;font-size:19px;transition:background .2s,color .2s}
+.promo-arrows button:hover{background:#17191b;color:#fff}
+@keyframes promo-copy-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes promo-float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(2deg)}}
+@media(max-width:760px){
+ .promo-carousel-inner{grid-template-columns:1fr;padding:0 18px 58px}
+ .promo-copy{padding:38px 4px 26px}
+ .promo-index{margin-top:17px}
+ .promo-copy h2{max-width:560px;font-size:clamp(38px,10vw,58px)}
+ .promo-description{margin-top:14px;font-size:12px;line-height:1.65}
+ .promo-action{margin-top:19px;padding:12px 16px}
+ .promo-tag{margin-top:18px;font-size:7px}
+ .promo-art{min-height:235px}
+ .promo-art-orbit{width:65%}
+ .promo-tooth{width:145px}
+ .promo-doctor-seal,.promo-location-mark{width:155px}
+ .promo-doctor-seal strong{font-size:64px}
+ .promo-location-mark span{font-size:43px}
+ .promo-location-mark strong{font-size:23px}
+ .promo-art-caption{right:15px;bottom:15px;left:15px}
+ .promo-art-number{top:14px;right:15px}
+ .promo-controls{right:18px;bottom:12px;left:18px}
+}
+@media(prefers-reduced-motion:reduce){.promo-copy,.promo-tooth{animation:none}}
