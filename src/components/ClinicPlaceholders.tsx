@@ -12,12 +12,21 @@ export default function ClinicPlaceholders() {
         <div>
           <p className="eyebrow text-terracotta">Fig. 04 / Profile</p>
           <h2 className="display-font mt-4 text-5xl">{c.doctor}</h2>
-          <div className="mt-7 aspect-[4/3] border border-dashed border-hairline bg-surface p-5">
-            <div className="flex h-full flex-col justify-between">
-              <span className="annotation">Portrait placeholder</span>
-              <div><p className="display-font text-3xl">{"{{DOCTOR_NAME}}"}</p><p className="mt-2 text-xs text-muted-ink">{"{{DOCTOR_QUALIFICATIONS}}"}</p></div>
-              <p className="annotation">Replace with clinic-approved details and photo</p>
-            </div>
+          <figure className="mt-7 overflow-hidden border border-hairline bg-surface">
+            <img
+              src="/brand/dr-nandlal-pandey-recognition.webp"
+              alt="Dr. Nandlal Pandey receiving a professional recognition trophy at the Dasana Foundation Summit 2026"
+              className="aspect-[4/3] w-full object-cover object-center"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption className="px-4 py-3 text-[10px] uppercase tracking-[.12em] text-muted-ink">
+              Professional recognition · Dasana Foundation Summit 2026
+            </figcaption>
+          </figure>
+          <div className="mt-5 border-l-2 border-terracotta pl-4">
+            <p className="display-font text-3xl">Dr. Nandlal Pandey</p>
+            <p className="mt-2 text-xs font-semibold uppercase tracking-[.14em] text-terracotta">BDS · Dental Surgeon</p>
           </div>
           <p className="mt-5 max-w-md text-sm leading-7 text-muted-ink">{c.doctorIntro}</p>
         </div>
